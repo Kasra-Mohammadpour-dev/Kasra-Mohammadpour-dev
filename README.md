@@ -1,16 +1,26 @@
-## Hi there 👋
+# Kasra Mohammadpour
 
-<!--
-**Kasra-Mohammadpour-dev/Kasra-Mohammadpour-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Artificial Intelligence | Python | Machine Learning | AI Agents
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About
+
+I work at the intersection of Artificial Intelligence, software development, and intelligent automation.
+
+My technical interests include Python programming, data science, machine learning, and AI agent development.
+
+I enjoy exploring emerging technologies and turning ideas into practical projects.
+
+### Technical Skills
+
+- Python Programming
+- Artificial Intelligence
+- Machine Learning
+- Data Science & Data Analysis
+- AI Agent Development
+- Intelligent Automation
+
+### Connect
+
+- LinkedIn: [Kasra Mohammadpour](https://www.linkedin.com/in/kasra-mohammadpour/)
